@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual Environments
+.venv/
+.venv-inference/
+venv/
+env/
+ENV/
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+credentials.json
+*.pem
+*.key
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+.jupyter/
+
+# Datasets
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+*.arrow
+*.parquet
+
+# Models & Model Weights
+models/lora_adapter/*
+!models/lora_adapter/.gitkeep
+
+models/qlora_adapter/*
+!models/qlora_adapter/.gitkeep
+
+models/final_model/*
+!models/final_model/.gitkeep
+
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+
+# Training Outputs & Checkpoints
+outputs/
+output/
+checkpoints/
+checkpoint-*/
+runs/
+logs/
+wandb/
+lightning_logs/
+trainer_state.json
+optimizer.pt
+scheduler.pt
+
+# Hugging Face & Cache
+.cache/
+huggingface_cache/
+hf_cache/
+.cache_huggingface/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.log
+*.tmp
+*.temp
+*.zip
