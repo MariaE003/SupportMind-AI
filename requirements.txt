@@ -1,0 +1,56 @@
+
+# Data Processing & EDA
+numpy
+pandas
+datasets
+matplotlib
+seaborn
+
+# NLP & Tokenization
+nltk
+tokenizers
+sentencepiece
+
+# Deep Learning & LLM
+torch
+transformers
+accelerate
+huggingface-hub
+safetensors
+
+# Fine-Tuning: LoRA & QLoRA
+peft
+trl
+bitsandbytes
+
+# Model Evaluation
+evaluate
+scikit-learn
+sacrebleu
+rouge-score
+bert-score
+absl-py
+
+# Training Monitoring
+tensorboard
+psutil
+nvidia-ml-py
+
+# Frontend & API Client
+streamlit
+openai
+requests
+
+# Configuration & Utilities
+python-dotenv
+pyyaml
+tqdm
+
+# Jupyter Notebook
+jupyter
+ipykernel
+ipywidgets
+
+
+# Testing
+pytest

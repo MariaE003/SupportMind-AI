@@ -1,0 +1,8 @@
+# LLM Inference Server
+vllm
+
+# API Client & Benchmark
+openai
+requests
+psutil
+nvidia-ml-py
